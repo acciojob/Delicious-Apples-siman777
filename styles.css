@@ -1,1 +1,283 @@
-/* your code here */
+/* Global styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(90, 114, 98);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Main product container */
+
+.product {
+    width: 90%;
+    max-width: 600px;
+    min-height: 600px;
+    background-color: rgb(241, 227, 227);
+    display: flex;
+    flex-direction: row;
+    border-radius: 6px;
+}
+
+
+/* Left section */
+
+.product__photo {
+    width: 50%;
+    display: flex;
+    align-items: center;
+}
+
+.photo-container {
+    width: 100%;
+    position: relative;
+    left: -40px;
+    background-color: rgb(124, 93, 93);
+    border-radius: 6px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Main apple photo */
+
+.photo-main {
+    height: 410px;
+    border-radius: 6px 6px 0 0;
+    position: relative;
+    background: radial-gradient(circle, #a83246, #4a0010);
+}
+
+.photo-main > img {
+    width: 95%;
+    height: auto;
+    position: absolute;
+    left: -55px;
+    top: 20%;
+}
+
+
+/* Share and heart icons */
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    color: white;
+    font-size: 20px;
+}
+
+.controls i {
+    cursor: pointer;
+}
+
+
+/* Photo album */
+
+.photo-album {
+    padding: 20px;
+    background-color: rgb(241, 227, 227);
+    border-radius: 0 0 6px 6px;
+}
+
+.photo-album > ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 5px;
+}
+
+.photo-album > ul > li {
+    width: 50px;
+    height: 50px;
+    border: 1px solid lightgray;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.photo-album img {
+    width: 90%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* Right section */
+
+.product__info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-right: 15px;
+    padding-bottom: 25px;
+}
+
+
+/* Product title */
+
+.title {
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+.title h1 {
+    margin-bottom: 5px;
+}
+
+.title span {
+    font-size: 12px;
+    color: rgb(153, 143, 143);
+}
+
+
+/* Product price */
+
+.price {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: rgb(207, 15, 15);
+}
+
+.price span {
+    font-size: 50px;
+    font-weight: 600;
+}
+
+
+/* Apple color variants */
+
+.fruits {
+    width: 60%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin-left: 30px;
+    gap: 5px;
+}
+
+.fruits li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.fruits img {
+    width: 90%;
+    object-fit: contain;
+}
+
+.selected {
+    border: 1px solid lightgray;
+    border-radius: 3px;
+}
+
+.variant h3,
+.description h3 {
+    font-weight: 900;
+    font-size: 15px;
+    color: rgb(153, 143, 143);
+}
+
+
+/* Benefits section */
+
+.benefits {
+    font-size: 15px;
+    padding-left: 20px;
+    margin-right: 14px;
+}
+
+.benefits li {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: black;
+}
+
+
+/* Add to cart button */
+
+.btn {
+    margin-top: 30px;
+    height: 50px;
+    width: 150px;
+    background-color: #ab062a;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #800420;
+}
+
+
+/* Responsive design */
+
+@media (max-width: 800px) {
+
+    .product {
+        flex-direction: column;
+        width: 90%;
+        margin: 20px 0;
+    }
+
+    .product__photo,
+    .product__info {
+        width: 100%;
+    }
+
+    .photo-container {
+        left: 0;
+    }
+
+    .photo-main {
+        height: 300px;
+    }
+
+    .photo-main > img {
+        width: 75%;
+        max-width: 250px;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .product__info {
+        padding: 20px;
+    }
+
+    .title {
+        margin-top: 0;
+    }
+
+    .fruits {
+        max-width: 180px;
+        margin-left: 0;
+    }
+
+    .btn {
+        margin-bottom: 20px;
+    }
+}
